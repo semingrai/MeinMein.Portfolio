@@ -9,7 +9,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <!-- Browsers keep files for a while. Raise every v= here when the code changes, so old and new files never mix. -->
+  <link rel="stylesheet" href="style.css?v=2" />
+  <script type="importmap">
+    { "imports": {
+      "./app.js": "./app.js?v=2",
+      "./intro.js": "./intro.js?v=2",
+      "./series.js": "./series.js?v=2",
+      "./galaxy.js": "./galaxy.js?v=2",
+      "./stars.js": "./stars.js?v=2"
+    } }
+  </script>
 </head>
 <body>
   <canvas id="galaxy" class="galaxy" aria-hidden="true"></canvas>
@@ -40,8 +50,10 @@
     </aside>
   </main>
 
-  <script type="module" src="galaxy.js"></script>
-  <script type="module" src="stars.js"></script>
-  <script type="module" src="app.js"></script>
+  <script type="module">
+    import './galaxy.js';
+    import './stars.js';
+    import './app.js';
+  </script>
 </body>
 </html>
