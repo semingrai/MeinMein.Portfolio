@@ -3,18 +3,32 @@ import { groupSeries, openings, partName, seriesName } from './series.js';
 
 const $ = id => document.getElementById(id);
 
-// Everything on the page is drawn from these. The order of items is the overall order, and its first five are the Top 5.
+// Everything on the page is drawn from these. The order of items is the order set by hand. It decides
+// the Top 5 and the first 20 places of the full ranking. Sorting below that never changes it.
 export const state = { items: [], selected: null, open: new Set() };
 
+export const BY_HAND = 20; // places set by hand. Everything below goes by rating.
+export const alwaysLast = item => /^one piece\b/i.test(item.title);
+const best = parts => Math.max(...parts.map(p => p.score ?? -1)); // unrated goes below every rating
+
+export const topFive = () => state.items.filter(i => !alwaysLast(i)).slice(0, 5);
+
 // The full ranking: one entry per title, but the parts of a series share one, placed where the best part is.
+// From place 21 on the best rating comes first (a series counts with its best part), and One Piece is always last.
 // Kept until the list changes, because drawing a long list asks for it very often.
 let known = { list: '', entries: [] };
 export function entries() {
-  const list = state.items.map(i => i.id + (i.links || '')).join();
+  const list = state.items.map(i => [i.id, i.score, i.links]).join();
   if (known.list !== list) {
-    known = { list, entries: groupSeries(state.items).map(parts => ({
+    const all = groupSeries(state.items).map(parts => ({
       key: parts.length > 1 ? `series ${parts.map(p => p.id).sort()[0]}` : parts[0].id, parts,
-    })) };
+    }));
+    const ranked = all.filter(e => !e.parts.some(alwaysLast));
+    known = { list, entries: [
+      ...ranked.slice(0, BY_HAND),
+      ...ranked.slice(BY_HAND).sort((a, b) => best(b.parts) - best(a.parts)),
+      ...all.filter(e => e.parts.some(alwaysLast)),
+    ] };
   }
   return known.entries;
 }
@@ -72,7 +86,7 @@ export function accent(item) {
 }
 
 // The top 5 of either list match their diamond border. Everything below takes its cover's colour.
-const special = item => state.items.indexOf(item) < 5 || place(item).entry < 5;
+const special = item => topFive().includes(item) || place(item).entry < 5;
 const tone = item => (special(item) ? '#aee0f7' : accent(item));
 
 // The local editor fills these in. Visitors get the plain versions.
@@ -158,7 +172,7 @@ export function renderLists() {
   $('count').textContent = items.length ? `${items.length} title${items.length === 1 ? '' : 's'}, best first` : '';
 
   $('top').hidden = !items.length;
-  $('top-list').replaceChildren(...items.slice(0, 5).map((item, i) => {
+  $('top-list').replaceChildren(...topFive().map((item, i) => {
     const li = h('li', { 'data-key': item.id, style: `--accent:${tone(item)}` },
       h('button', { className: 'top-card', type: 'button', 'aria-current': current(item), onclick: () => select(item.id) },
         h('span', { className: 'poster' },
@@ -218,13 +232,16 @@ const plainBody = item => [
 export function renderDetail() {
   const box = $('detail');
   if (playing !== state.selected) stopPlaying();
-  const i = state.items.findIndex(x => x.id === state.selected);
-  const item = state.items[i];
+  const item = state.items.find(x => x.id === state.selected);
   box.hidden = !item;
   if (!item) return closeSheet();
   box.style.setProperty('--accent', tone(item));
-  const spot = i < 5 ? { label: 'Top 5', number: i + 1 } : place(item);
-  const step = (label, to) => h('button', { type: 'button', className: 'step', disabled: !state.items[to], onclick: () => select(state.items[to].id) }, label);
+  const i = topFive().indexOf(item);
+  const spot = i >= 0 ? { label: 'Top 5', number: i + 1 } : place(item);
+  // Previous and next walk through the Top 5 first, then down the ranking.
+  const walk = [...new Set([...topFive(), ...entries().flatMap(e => e.parts)])];
+  const at = walk.indexOf(item);
+  const step = (label, to) => h('button', { type: 'button', className: 'step', disabled: !walk[to], onclick: () => select(walk[to].id) }, label);
 
   $('detail-body').replaceChildren(
     h('div', { className: 'detail-head' },
@@ -239,7 +256,7 @@ export function renderDetail() {
         item.score !== null && h('div', { className: 'score-line' }, h('dt', {}, 'Rating'), h('dd', { className: 'big tint' }, score(item))))),
     ...(item.genres.length ? [h('p', { className: 'genres' }, item.genres.join(', '))] : []),
     ...(hooks.detailBody || plainBody)(item).filter(Boolean),
-    h('div', { className: 'steps' }, step('← Previous', i - 1), step('Next →', i + 1)));
+    h('div', { className: 'steps' }, step('← Previous', at - 1), step('Next →', at + 1)));
 }
 
 document.addEventListener('keydown', e => e.key === 'Escape' && closeSheet());
@@ -254,7 +271,7 @@ async function start() {
     console.error(err);
     hooks.emptyText = 'The list could not be loaded. Try refreshing the page.';
   }
-  state.selected = state.items[0]?.id ?? null;
+  state.selected = (topFive()[0] || state.items[0])?.id ?? null;
 
   // The editor only exists while its server runs on this computer.
   if (['localhost', '127.0.0.1'].includes(location.hostname)) {
@@ -267,7 +284,7 @@ async function start() {
 
   renderLists();
   renderDetail();
-  playIntro(state.items.slice(0, 5).map(item => ({ cover: item.cover, color: accent(item) })));
+  playIntro(topFive().map(item => ({ cover: item.cover, color: accent(item) })));
 }
 
 start();

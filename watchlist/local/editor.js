@@ -1,5 +1,5 @@
 // Editing tools. app.js loads this only when the local server answers.
-import { MONTHS, state, hooks, h, entries, partsOf, place, play, select, stopPlaying, renderLists, renderDetail } from '../app.js';
+import { BY_HAND, MONTHS, alwaysLast, state, topFive, hooks, h, entries, partsOf, place, play, select, stopPlaying, renderLists, renderDetail } from '../app.js';
 import { jojoOpenings } from '../series.js';
 
 const status = h('p', { className: 'save-status', role: 'status' });
@@ -100,7 +100,13 @@ function shifted(list, from, to) {
 }
 
 // A spot in the Top 5.
-const moveOverall = (id, to) => reorder(shifted(state.items, state.items.findIndex(i => i.id === id), to));
+function moveOverall(id, to) {
+  const item = state.items.find(i => i.id === id);
+  const next = topFive().filter(i => i !== item)[Math.max(to, 0)]; // the title it goes in front of
+  const rest = state.items.filter(i => i !== item);
+  rest.splice(next ? rest.indexOf(next) : rest.length, 0, item);
+  reorder(rest);
+}
 
 // A spot inside a series. Other titles keep their places.
 function movePart(id, to) {
@@ -109,15 +115,32 @@ function movePart(id, to) {
   reorder(state.items.map(item => (parts.includes(item) ? order.shift() : item)));
 }
 
-// A spot in the full ranking, where a series counts as one.
+// A spot in the full ranking, where a series counts as one. Only the first 20 are set by hand.
 function moveEntry(key, to) {
   const all = entries();
   const from = all.findIndex(e => e.key === key);
+  const { parts } = all[from];
+  if (to >= BY_HAND && from >= BY_HAND) {
+    reorder(state.items);
+    return say(`Below ${BY_HAND}, titles are sorted by rating. Change the rating, or drag it into the top ${BY_HAND}.`);
+  }
   if (from === to) return reorder(state.items);
-  const next = all.filter(e => e.key !== key)[Math.max(to, 0)]?.parts[0]; // the title it goes in front of
-  const end = next ? state.items.indexOf(next) : state.items.length;
-  const ahead = all[from].parts.filter(p => state.items.indexOf(p) < end);
-  const moving = ahead.length ? ahead : [all[from].parts[0]];
+  const others = all.filter(e => e.key !== key);
+  let moving = parts;
+  let next;
+  if (to < BY_HAND) {
+    next = others[Math.max(to, 0)]?.parts[0]; // the title it goes in front of
+    const end = next ? state.items.indexOf(next) : state.items.length;
+    const ahead = parts.filter(p => state.items.indexOf(p) < end);
+    moving = ahead.length ? ahead : [parts[0]];
+  } else {
+    // It leaves the first 20, so the best one below moves up into place 20.
+    const up = others[BY_HAND - 1];
+    const below = others.slice(BY_HAND - 1).flatMap(e => e.parts).filter(i => !alwaysLast(i));
+    next = state.items.find(i => below.includes(i));
+    moving = [up.parts[0], ...parts];
+  }
+  if (moving.includes(next)) next = state.items.slice(state.items.indexOf(next)).find(i => !moving.includes(i));
   const rest = state.items.filter(i => !moving.includes(i));
   rest.splice(next ? rest.indexOf(next) : rest.length, 0, ...moving);
   reorder(rest);
@@ -294,7 +317,8 @@ function fields(item) {
       e.target.setAttribute('aria-invalid', String(!ok));
       if (!ok) return say('Ratings go from 0 to 10, with one decimal.', true);
       item.score = e.target.value === '' ? null : Number(e.target.value);
-      renderLists();
+      renderLists(); // below 20 this can move it
+      rankInput.value = place(item).number;
       saveSoon();
     },
   });
