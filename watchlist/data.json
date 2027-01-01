@@ -84,6 +84,23 @@
       "cover": "covers/anilist-190327.jpg",
       "score": null,
       "review": ""
+    },
+    {
+      "id": "anilist-3603",
+      "title": "JoJo no Kimyou na Bouken: Phantom Blood",
+      "type": "Anime film",
+      "year": 2007,
+      "studio": "APPP",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "color": "#e4ae35",
+      "cover": "covers/anilist-3603.png",
+      "score": null,
+      "review": ""
     }
   ]
 }

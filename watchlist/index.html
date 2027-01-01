@@ -12,6 +12,8 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <canvas id="galaxy" class="galaxy" aria-hidden="true"></canvas>
+  <canvas id="stars" class="stars" aria-hidden="true"></canvas>
   <header class="site-header">
     <div class="heading">
       <a class="back" href="../">&larr; Portfolio</a>
@@ -33,9 +35,13 @@
         <p id="message" class="message" hidden></p>
       </section>
     </div>
-    <aside id="detail" class="detail" aria-label="Rating and review" hidden></aside>
+    <aside id="detail" class="detail" aria-label="Rating and review" hidden>
+      <div id="detail-body" class="detail-body"></div>
+    </aside>
   </main>
 
+  <script type="module" src="galaxy.js"></script>
+  <script type="module" src="stars.js"></script>
   <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -84,10 +84,23 @@ async function search(q) {
       .then(list => list.map(r => r.show).filter(s => s.image && !s.genres.includes('Anime')).slice(0, 5).map(s => fromTvmaze(s))),
   ]);
   if (anime.status === 'rejected' && shows.status === 'rejected') throw anime.reason;
+  // Closest title first: the same, then starting with it, then containing it.
+  const plain = s => (s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const want = plain(q);
+  const distance = ({ title }) => {
+    const t = plain(title);
+    return t === want ? 0 : t.startsWith(want) ? 1 : t.includes(want) ? 2 : 3;
+  };
   return {
-    results: [...(anime.value || []), ...(shows.value || [])].map(({ images, ...r }) => r),
+    results: [...(anime.value || []), ...(shows.value || [])].sort((a, b) => distance(a) - distance(b)).map(({ images, ...r }) => r),
     missing: [anime.status === 'rejected' && 'anime', shows.status === 'rejected' && 'TV shows'].filter(Boolean),
   };
+}
+
+// Opening songs, as 30 second previews. The Japanese store has the original singers.
+async function searchSongs(q) {
+  const { results } = await getJson(`https://itunes.apple.com/search?media=music&entity=song&limit=8&country=JP&term=${encodeURIComponent(q)}`);
+  return { songs: results.map(r => cleanOpening({ song: r.trackName, artist: r.artistName, preview: r.previewUrl, link: r.trackViewUrl })).filter(Boolean) };
 }
 
 async function fetchItem(id) {
@@ -102,7 +115,7 @@ async function fetchItem(id) {
     found = fromTvmaze(s, s._embedded?.episodes?.length || null);
   }
   const { thumb, images, ...item } = found;
-  return { ...item, cover: await saveCover(item.id, images), score: null, review: '' };
+  return { ...item, cover: await saveCover(item.id, images), score: null, watched: null, review: '' };
 }
 
 async function saveCover(id, urls) {
@@ -124,6 +137,11 @@ async function saveCover(id, urls) {
 const text = (v, max) => String(v ?? '').slice(0, max);
 const whole = v => (Number.isInteger(v) && v > 0 ? v : null);
 
+function cleanOpening(o) {
+  if (!/^https:\/\/audio-ssl\.itunes\.apple\.com\/[^\s"]+$/.test(o?.preview) || !/^https:\/\/music\.apple\.com\/[^\s"]+$/.test(o.link)) return null;
+  return { song: text(o.song, 200), artist: text(o.artist, 200), preview: text(o.preview, 500), link: text(o.link, 1000) };
+}
+
 function cleanItem(i) {
   if (!/^(anilist|tvmaze)-\d+$/.test(i?.id)) throw new UserError('Unknown title.');
   if (!new RegExp(`^covers/${i.id}\\.(jpg|png|webp)$`).test(i.cover)) throw new UserError('Bad cover path.');
@@ -133,7 +151,9 @@ function cleanItem(i) {
     id: i.id, title: text(i.title, 200), type: text(i.type, 20), year: whole(i.year), studio: text(i.studio, 100),
     episodes: whole(i.episodes), genres: (Array.isArray(i.genres) ? i.genres : []).slice(0, 3).map(g => text(g, 30)),
     color: /^#[0-9a-f]{6}$/i.test(i.color) ? i.color : null, cover: i.cover,
-    score: score === null ? null : Math.round(score * 10) / 10, review: text(i.review, 2000),
+    score: score === null ? null : Math.round(score * 10) / 10,
+    watched: /^\d{4}(-(0[1-9]|1[0-2]))?$/.test(i.watched) ? i.watched : null, review: text(i.review, 2000),
+    opening: cleanOpening(i.opening),
   };
 }
 
@@ -170,7 +190,7 @@ const git = (...args) => new Promise((resolve, reject) => {
     (err, stdout, stderr) => (err ? reject(Object.assign(err, { stderr })) : resolve(stdout.trim())));
 });
 
-const CONTENT = ['watchlist/data.json', 'watchlist/covers'];
+const CONTENT = ['watchlist']; // the whole watchlist folder, never the rest of the portfolio
 
 async function publishState() {
   const live = Boolean(await git('ls-tree', 'origin/main', 'watchlist/index.html').catch(() => ''));
@@ -221,6 +241,10 @@ async function api(req, url) {
   if (route === 'GET /api/search') {
     const q = (url.searchParams.get('q') || '').trim();
     return q ? search(q) : { results: [], missing: [] };
+  }
+  if (route === 'GET /api/songs') {
+    const q = (url.searchParams.get('q') || '').trim();
+    return q ? searchSongs(q) : { songs: [] };
   }
   if (route === 'POST /api/item') return fetchItem((await readBody(req)).id);
   if (route === 'PUT /api/items') {

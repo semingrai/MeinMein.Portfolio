@@ -1,5 +1,6 @@
 // Editing tools. app.js loads this only when the local server answers.
-import { state, hooks, h, select, renderLists, renderDetail } from '../app.js';
+import { MONTHS, state, hooks, h, entries, partsOf, place, play, select, stopPlaying, renderLists, renderDetail } from '../app.js';
+import { jojoOpenings } from '../series.js';
 
 const status = h('p', { className: 'save-status', role: 'status' });
 const publishButton = h('button', { type: 'button', className: 'publish', onclick: publish }, 'Publish');
@@ -83,14 +84,43 @@ async function publish() {
 
 // ---------- changing the list ----------
 
-function move(id, to) {
-  const from = state.items.findIndex(i => i.id === id);
-  const target = Math.min(Math.max(to, 0), state.items.length - 1);
-  if (from < 0 || from === target) return renderDetail();
-  state.items.splice(target, 0, ...state.items.splice(from, 1));
+function reorder(items) {
+  const changed = items.some((item, i) => item !== state.items[i]);
+  state.items = items;
   renderLists();
   renderDetail();
-  saveSoon();
+  if (changed) saveSoon();
+}
+
+// Takes one thing out of a list and puts it back at another place.
+function shifted(list, from, to) {
+  const rest = list.filter((_, i) => i !== from);
+  rest.splice(Math.min(Math.max(to, 0), rest.length), 0, list[from]);
+  return rest;
+}
+
+// A spot in the Top 5.
+const moveOverall = (id, to) => reorder(shifted(state.items, state.items.findIndex(i => i.id === id), to));
+
+// A spot inside a series. Other titles keep their places.
+function movePart(id, to) {
+  const parts = partsOf(state.items.find(i => i.id === id));
+  const order = shifted(parts, parts.findIndex(i => i.id === id), to);
+  reorder(state.items.map(item => (parts.includes(item) ? order.shift() : item)));
+}
+
+// A spot in the full ranking, where a series counts as one.
+function moveEntry(key, to) {
+  const all = entries();
+  const from = all.findIndex(e => e.key === key);
+  if (from === to) return reorder(state.items);
+  const next = all.filter(e => e.key !== key)[Math.max(to, 0)]?.parts[0]; // the title it goes in front of
+  const end = next ? state.items.indexOf(next) : state.items.length;
+  const ahead = all[from].parts.filter(p => state.items.indexOf(p) < end);
+  const moving = ahead.length ? ahead : [all[from].parts[0]];
+  const rest = state.items.filter(i => !moving.includes(i));
+  rest.splice(next ? rest.indexOf(next) : rest.length, 0, ...moving);
+  reorder(rest);
 }
 
 function remove(id) {
@@ -120,17 +150,18 @@ async function coverColor(src) {
 }
 
 async function add(result) {
-  if (state.items.some(i => i.id === result.id)) return select(result.id);
   say(`Adding ${result.title}…`);
   try {
     const item = await call('POST', '/api/item', { id: result.id });
-    if (state.items.some(i => i.id === item.id)) return;
+    if (state.items.some(i => i.id === item.id)) return true;
     item.color ||= await coverColor(item.cover).catch(() => null);
     state.items.push(item);
-    select(item.id);
+    select(item.id, { open: false });
     saveSoon();
+    return true;
   } catch (err) {
     say(err.message, true);
+    return false;
   }
 }
 
@@ -139,8 +170,8 @@ async function add(result) {
 function searchBar() {
   const list = h('ul', { className: 'results', id: 'results', hidden: true });
   const input = h('input', {
-    type: 'search', placeholder: 'Search an anime or show to add', autocomplete: 'off',
-    'aria-label': 'Search an anime or show to add',
+    type: 'search', placeholder: 'Search any anime or show', autocomplete: 'off',
+    'aria-label': 'Search any anime or show',
   });
   const box = h('div', { className: 'search' }, input, list);
   let run = 0;
@@ -156,11 +187,26 @@ function searchBar() {
       if (mine !== run) return;
       if (!results.length) return note(`Nothing found for “${q}”. Try the original or a shorter title.`);
       list.replaceChildren(...results.map(r => {
-        const at = state.items.findIndex(i => i.id === r.id);
-        return h('li', {}, h('button', { type: 'button', onclick: () => { close(); input.value = ''; add(r); } },
-          h('img', { src: r.thumb, alt: '', width: 36, height: 51 }),
+        const listed = () => state.items.some(i => i.id === r.id);
+        const label = h('em', {});
+        const show = () => {
+          label.textContent = listed() ? 'On your list' : '+ Add';
+          label.classList.toggle('added', listed());
+        };
+        show();
+        // The results stay open after adding, so several titles can go in at once.
+        const button = h('button', { type: 'button', onclick: async () => {
+          if (listed()) { close(); return select(r.id); }
+          button.disabled = true;
+          label.textContent = 'Adding…';
+          await add(r);
+          button.disabled = false;
+          show();
+        } },
+          h('img', { src: r.thumb, alt: '', width: 46, height: 65 }),
           h('span', {}, h('strong', {}, r.title), h('small', {}, [r.type, r.year, r.studio].filter(Boolean).join(', '))),
-          h('em', {}, at < 0 ? 'Add' : `Ranked ${at + 1}`)));
+          label);
+        return h('li', {}, button);
       }), ...missing.map(m => h('li', { className: 'note' }, `The ${m} search is not answering right now.`)));
       list.hidden = false;
     } catch (err) {
@@ -168,6 +214,12 @@ function searchBar() {
     }
   }
 
+  input.addEventListener('focus', () => { if (input.value.trim() && list.querySelector('button')) list.hidden = false; });
+  document.addEventListener('keydown', e => {
+    if (e.key !== '/' || e.target.closest('input, textarea, select')) return;
+    e.preventDefault();
+    input.focus();
+  });
   input.addEventListener('input', () => {
     close();
     const q = input.value.trim();
@@ -177,6 +229,10 @@ function searchBar() {
   });
   box.addEventListener('keydown', e => {
     if (e.key === 'Escape') { close(); input.focus(); }
+    if (e.key === 'Enter' && e.target === input) {
+      list.querySelector('button')?.click(); // Enter adds the first result
+      input.select(); // typing again starts a new search
+    }
     if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
     const stops = [input, ...list.querySelectorAll('button')];
     const next = stops[stops.indexOf(document.activeElement) + (e.key === 'ArrowDown' ? 1 : -1)];
@@ -186,9 +242,51 @@ function searchBar() {
   return box;
 }
 
+// ---------- opening song ----------
+// JoJo parts bring their own. For everything else, pick it here once.
+
+function openingField(item) {
+  const list = h('ul', { className: 'songs' });
+  const note = message => list.replaceChildren(h('li', { className: 'note' }, message));
+  const input = h('input', { type: 'search', placeholder: 'Search the opening song', autocomplete: 'off', 'aria-label': 'Search the opening song' });
+  let run = 0;
+  let wait;
+
+  const choose = song => {
+    item.opening = song;
+    stopPlaying();
+    if (song) play(item);
+    input.value = '';
+    showChosen();
+    saveSoon();
+  };
+  const showChosen = () => list.replaceChildren(...(item.opening
+    ? [h('li', {}, h('span', {}, `${item.opening.song}, ${item.opening.artist}`), h('button', { type: 'button', className: 'remove', onclick: () => choose(null) }, 'Remove'))] : []));
+
+  input.addEventListener('input', () => {
+    clearTimeout(wait);
+    const mine = ++run;
+    const q = input.value.trim();
+    if (q.length < 2) return showChosen();
+    wait = setTimeout(async () => {
+      try {
+        const { songs } = await call('GET', `/api/songs?q=${encodeURIComponent(q)}`);
+        if (mine !== run) return;
+        if (!songs.length) return note('No song found. Try the song name with the artist.');
+        list.replaceChildren(...songs.map(s => h('li', {}, h('button', { type: 'button', onclick: () => choose(s) }, h('strong', {}, s.song), h('small', {}, s.artist)))));
+      } catch (err) {
+        if (mine === run) note(err.message);
+      }
+    }, 400);
+  });
+  showChosen();
+  return h('div', { className: 'wide opening-field' }, h('span', {}, 'Opening'), input, list);
+}
+
 // ---------- rating, rank and review fields ----------
 
-function fields(item, index) {
+function fields(item) {
+  const spot = place(item);
   const scoreInput = h('input', {
     type: 'number', min: 0, max: 10, step: 0.1, value: item.score ?? '', placeholder: '–',
     oninput: e => {
@@ -201,9 +299,25 @@ function fields(item, index) {
     },
   });
   const rankInput = h('input', {
-    type: 'number', min: 1, max: state.items.length, step: 1, value: index + 1,
-    onchange: e => move(item.id, (Math.round(Number(e.target.value)) || index + 1) - 1),
+    type: 'number', min: 1, max: spot.of, step: 1, value: spot.number,
+    onchange: e => (spot.grouped ? movePart : moveEntry)(item.id, (Math.round(Number(e.target.value)) || spot.number) - 1),
   });
+  const [year = '', month = ''] = (item.watched || '').split('-');
+  const thisYear = new Date().getFullYear();
+  const option = (value, label, chosen) => h('option', { value, selected: value === chosen }, label);
+  const monthSelect = h('select', { 'aria-label': 'Month watched', onchange: () => {
+    if (monthSelect.value && !yearSelect.value) yearSelect.value = String(thisYear);
+    setWatched();
+  } }, option('', 'Month', month), MONTHS.map((m, i) => option(String(i + 1).padStart(2, '0'), m, month)));
+  const yearSelect = h('select', { 'aria-label': 'Year watched', onchange: () => {
+    if (!yearSelect.value) monthSelect.value = '';
+    setWatched();
+  } }, option('', 'Year', year), Array.from({ length: thisYear - 1979 }, (_, i) => String(thisYear - i)).map(y => option(y, y, year)));
+  function setWatched() {
+    item.watched = [yearSelect.value, monthSelect.value].filter(Boolean).join('-') || null;
+    saveSoon();
+  }
+
   const review = h('textarea', {
     rows: 5, maxLength: 2000, value: item.review, placeholder: 'A few lines about it',
     oninput: e => { item.review = e.target.value; renderLists(); saveSoon(); },
@@ -216,45 +330,84 @@ function fields(item, index) {
 
   return [
     h('div', { className: 'fields' },
-      h('label', {}, 'Rating out of 10', scoreInput),
-      h('label', {}, 'Rank', rankInput),
+      h('label', {}, 'Rating', scoreInput),
+      h('label', {}, spot.label, rankInput),
+      h('div', { className: 'wide watched-fields' }, h('span', {}, 'Watched'), monthSelect, yearSelect),
+      jojoOpenings(item).length ? null : openingField(item),
       h('label', { className: 'wide' }, 'Review', review)),
     removeButton,
   ];
 }
 
 // ---------- drag to reorder ----------
+// Works in the Top 5, in the ranking and inside a series. The others move aside while you drag.
+// A title dragged from one list onto another takes that spot there.
 
-let dragged = null;
+let drag = null; // over: a title in another list, last: the one just swapped with
 
-function makeDraggable(li, item, index) {
+const kind = li => (li.parentElement.id === 'top-list' ? 'top' : li.parentElement.id === 'ranking' ? 'entry' : 'part');
+const MOVES = { top: moveOverall, entry: moveEntry, part: movePart };
+
+function makeDraggable(li, item) { // no item means a whole series
   li.draggable = true;
-  li.title = 'Drag to change the rank';
+  li.querySelectorAll('img').forEach(img => { img.draggable = false; });
+  if (li.querySelector('.row')) li.prepend(h('span', { className: 'grip', title: 'Drag to change the rank', 'aria-hidden': 'true' }, '⠿'));
   li.addEventListener('dragstart', e => {
-    dragged = item.id;
+    e.stopPropagation(); // a part sits inside the group, which can be dragged too
+    drag = { key: li.dataset.key, item, li, from: kind(li), over: null, last: null };
     e.dataTransfer.effectAllowed = 'move';
-    e.dataTransfer.setData('text/plain', item.title);
-    li.classList.add('dragging');
+    e.dataTransfer.setData('text/plain', item?.title ?? li.dataset.key);
+    setTimeout(() => li.classList.add('dragging')); // after the browser has taken its picture
   });
-  li.addEventListener('dragend', () => { dragged = null; li.classList.remove('dragging'); });
-  li.addEventListener('dragover', e => {
-    if (!dragged) return;
-    e.preventDefault();
-    const from = state.items.findIndex(i => i.id === dragged);
-    li.classList.toggle('drop-above', index < from);
-    li.classList.toggle('drop-below', index > from);
+  li.addEventListener('dragend', e => {
+    e.stopPropagation();
+    const { key, over } = drag;
+    const spot = over || li;
+    drag = null;
+    const to = [...spot.parentElement.children].indexOf(spot);
+    const go = MOVES[kind(spot)];
+    renderLists(); // Escape puts everything back
+    if (e.dataTransfer.dropEffect !== 'none') go(key, to);
   });
-  li.addEventListener('dragleave', () => li.classList.remove('drop-above', 'drop-below'));
-  li.addEventListener('drop', e => {
-    e.preventDefault();
-    if (dragged) move(dragged, index);
-  });
+}
+
+// The title under the pointer, if the dragged one can take its spot.
+function targetOf(e) {
+  let li = e.target.closest?.('#top-list > li, #ranking li');
+  if (!li) return null;
+  const series = drag.item && place(drag.item).grouped ? partsOf(drag.item).map(i => i.id) : null;
+  if (kind(li) === 'part' && !series) li = li.closest('#ranking > li');
+  if (kind(li) === 'top') return drag.item ? li : null; // a whole series does not fit one spot
+  return !series || (kind(li) === 'part' && series.includes(li.dataset.key)) ? li : null;
+}
+
+function dragOver(e) {
+  if (!drag) return;
+  e.preventDefault(); // letting go anywhere counts
+  e.dataTransfer.dropEffect = 'move';
+  const target = targetOf(e);
+  if (!target) return;
+  if (target === drag.li) { drag.last = null; return; }
+  if (target === drag.last) return; // already swapped, do not swap straight back
+  drag.last = target;
+  drag.over?.classList.remove('drop-here');
+  drag.over = null;
+  if (kind(target) !== drag.from) {
+    drag.over = target;
+    target.classList.add('drop-here');
+    return;
+  }
+  // Take the spot of the title under the pointer. The ones in between shift over.
+  const places = [...target.parentElement.children];
+  target[places.indexOf(drag.li) > places.indexOf(target) ? 'before' : 'after'](drag.li);
 }
 
 export function setup(initial) {
   document.body.classList.add('editing');
   hooks.detailBody = fields;
   hooks.row = makeDraggable;
+  document.addEventListener('dragover', dragOver);
+  document.addEventListener('drop', dragOver); // a quick flick may end without a last dragover
   hooks.emptyText = 'Nothing here yet. Search a title above to add your first one.';
   document.getElementById('tools').append(searchBar(), publishButton, status);
   showState(initial);
