@@ -1,20 +1,25 @@
 import { playIntro } from './intro.js';
-import { openings, partName, seriesOf } from './series.js';
+import { groupSeries, openings, partName, seriesName } from './series.js';
 
 const $ = id => document.getElementById(id);
 
 // Everything on the page is drawn from these. The order of items is the overall order, and its first five are the Top 5.
 export const state = { items: [], selected: null, open: new Set() };
 
-// Parts of one series. Shows and anime are kept apart, in case they share a name.
-const seriesKey = item => `${item.type === 'Show' ? 'show' : 'anime'} ${seriesOf(item)}`;
-export const partsOf = item => state.items.filter(i => seriesKey(i) === seriesKey(item));
-
 // The full ranking: one entry per title, but the parts of a series share one, placed where the best part is.
+// Kept until the list changes, because drawing a long list asks for it very often.
+let known = { list: '', entries: [] };
 export function entries() {
-  const groups = Map.groupBy(state.items, seriesKey);
-  return [...groups].map(([key, parts]) => ({ key: parts.length > 1 ? key : parts[0].id, parts }));
+  const list = state.items.map(i => i.id + (i.links || '')).join();
+  if (known.list !== list) {
+    known = { list, entries: groupSeries(state.items).map(parts => ({
+      key: parts.length > 1 ? `series ${parts.map(p => p.id).sort()[0]}` : parts[0].id, parts,
+    })) };
+  }
+  return known.entries;
 }
+
+export const partsOf = item => entries().find(e => e.parts.includes(item)).parts;
 
 // Where a title stands in the full ranking, or inside its series.
 export function place(item) {
@@ -182,15 +187,16 @@ export function renderLists() {
   // A series is one entry that opens like a playlist.
   const seriesRow = (key, parts, number) => {
     const open = state.open.has(key);
+    const name = seriesName(parts);
     const li = h('li', { 'data-key': key, className: 'group' },
       h('button', { className: 'row', type: 'button', 'aria-expanded': String(open), onclick: () => { state.open[open ? 'delete' : 'add'](key); renderLists(); } },
         h('span', { className: 'rank' }, String(number)),
-        h('span', { className: 'stack' }, parts.slice(0, 3).map(p => h('img', { src: p.cover, alt: '', width: 62, height: 88 }))),
+        h('span', { className: 'stack' }, parts.slice(0, 3).map(p => h('img', { src: p.cover, alt: '', width: 62, height: 88, loading: 'lazy' }))),
         h('span', { className: 'row-text' },
-          h('span', { className: 'row-title' }, seriesOf(parts[0])),
+          h('span', { className: 'row-title' }, name),
           h('span', { className: 'row-facts' }, `${parts.length} parts`)),
         h('span', { className: 'chevron', 'aria-hidden': 'true' })),
-      open && h('ol', { className: 'parts' }, parts.map((p, i) => row(p, i + 1, partName(p)))));
+      open && h('ol', { className: 'parts' }, parts.map((p, i) => row(p, i + 1, partName(p, name)))));
     hooks.row?.(li, null);
     return li;
   };

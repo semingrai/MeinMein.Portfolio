@@ -402,6 +402,20 @@ function dragOver(e) {
   target[places.indexOf(drag.li) > places.indexOf(target) ? 'before' : 'after'](drag.li);
 }
 
+// Titles added before the links existed get them once, when the editor opens.
+async function findLinks() {
+  const missing = state.items.filter(i => i.id.startsWith('anilist-') && typeof i.links !== 'string');
+  if (!missing.length) return;
+  try {
+    const { links } = await call('POST', '/api/links', { ids: missing.map(i => i.id) });
+    for (const item of missing) if (links[item.id] !== undefined) item.links = links[item.id];
+    renderLists();
+    saveSoon();
+  } catch (err) {
+    console.error(err); // tried again next time; parts with matching names are grouped anyway
+  }
+}
+
 export function setup(initial) {
   document.body.classList.add('editing');
   hooks.detailBody = fields;
@@ -411,4 +425,5 @@ export function setup(initial) {
   hooks.emptyText = 'Nothing here yet. Search a title above to add your first one.';
   document.getElementById('tools').append(searchBar(), publishButton, status);
   showState(initial);
+  setTimeout(findLinks, 4000); // after the opening animation
 }

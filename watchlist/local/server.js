@@ -97,6 +97,35 @@ async function search(q) {
   };
 }
 
+// The other parts of each title's series: "20,1735". Follows prequels and sequels a few steps,
+// so parts still find each other when the ones between them are not on the list.
+const SAME_SERIES = ['PREQUEL', 'SEQUEL', 'PARENT', 'SIDE_STORY', 'SPIN_OFF', 'ALTERNATIVE', 'SUMMARY', 'COMPILATION'];
+const MAIN_LINE = ['PREQUEL', 'SEQUEL', 'PARENT'];
+
+async function findLinks(ids) {
+  const edges = new Map();
+  let next = ids;
+  for (let step = 0; step < 3 && next.length; step++) {
+    for (let i = 0; i < next.length; i += 50) {
+      const d = await anilist('query ($ids: [Int]) { Page(perPage: 50) { media(id_in: $ids) { id relations { edges { relationType node { id type } } } } } }', { ids: next.slice(i, i + 50) });
+      for (const m of d.Page.media) edges.set(m.id, m.relations.edges.filter(e => e.node.type === 'ANIME' && SAME_SERIES.includes(e.relationType)));
+    }
+    next = [...new Set([...edges.values()].flat().filter(e => MAIN_LINE.includes(e.relationType)).map(e => e.node.id))].filter(id => !edges.has(id));
+  }
+  return Object.fromEntries(ids.filter(id => edges.has(id)).map(id => {
+    const found = new Set();
+    const line = new Set([id]);
+    for (const at of line) { // grows while it runs
+      for (const e of edges.get(at) || []) {
+        found.add(e.node.id);
+        if (MAIN_LINE.includes(e.relationType)) line.add(e.node.id);
+      }
+    }
+    found.delete(id);
+    return [`anilist-${id}`, [...found].join()];
+  }));
+}
+
 // Opening songs, as 30 second previews. The Japanese store has the original singers.
 async function searchSongs(q) {
   const { results } = await getJson(`https://itunes.apple.com/search?media=music&entity=song&limit=8&country=JP&term=${encodeURIComponent(q)}`);
@@ -115,7 +144,8 @@ async function fetchItem(id) {
     found = fromTvmaze(s, s._embedded?.episodes?.length || null);
   }
   const { thumb, images, ...item } = found;
-  return { ...item, cover: await saveCover(item.id, images), score: null, watched: null, review: '' };
+  const links = source === 'anilist' ? (await findLinks([Number(num)]).catch(() => ({})))[id] ?? null : null;
+  return { ...item, links, cover: await saveCover(item.id, images), score: null, watched: null, review: '' };
 }
 
 async function saveCover(id, urls) {
@@ -154,6 +184,7 @@ function cleanItem(i) {
     score: score === null ? null : Math.round(score * 10) / 10,
     watched: /^\d{4}(-(0[1-9]|1[0-2]))?$/.test(i.watched) ? i.watched : null, review: text(i.review, 2000),
     opening: cleanOpening(i.opening),
+    links: typeof i.links === 'string' && /^[\d,]{0,3000}$/.test(i.links) ? i.links : null,
   };
 }
 
@@ -185,11 +216,13 @@ const inOrder = job => (queue = queue.catch(() => {}).then(job));
 
 // ---------- publishing (git) ----------
 
+// Ten minutes, because a first upload with hundreds of covers is slow.
 const git = (...args) => new Promise((resolve, reject) => {
-  execFile('git', args, { cwd: REPO, timeout: 90000, windowsHide: true, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } },
+  execFile('git', args, { cwd: REPO, timeout: 600000, windowsHide: true, env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } },
     (err, stdout, stderr) => (err ? reject(Object.assign(err, { stderr })) : resolve(stdout.trim())));
 });
 
+const MAX_UPLOAD = 1.5e6; // about a minute on a slow connection
 const CONTENT = ['watchlist']; // the whole watchlist folder, never the rest of the portfolio
 
 async function publishState() {
@@ -213,14 +246,35 @@ async function publish() {
   if (waiting.some(f => !CONTENT.some(c => f === c || f.startsWith(`${c}/`)))) {
     throw new UserError('You have other portfolio commits that are not pushed yet. Push those first, then publish.');
   }
-  if (await git('status', '--porcelain', '--', ...CONTENT)) {
-    await git('add', '-A', '--', ...CONTENT);
-    await git('commit', '-m', 'Update watchlist', '--', ...CONTENT);
+  await git('add', '-A', '--', ...CONTENT);
+  const covers = (await git('diff', '--cached', '--name-only', '--diff-filter=AM', 'origin/main', '--', 'watchlist/covers')).split('\n').filter(Boolean);
+  const batches = [[]];
+  let size = 0;
+  for (const file of covers) {
+    const bytes = (await fs.stat(path.join(REPO, file))).size;
+    if (size && size + bytes > MAX_UPLOAD) { batches.push([]); size = 0; }
+    batches.at(-1).push(file);
+    size += bytes;
   }
-  // Plain HTTP/1.1 with a big buffer: uploads with covers were dropped without it.
-  await git('-c', 'http.version=HTTP/1.1', '-c', 'http.postBuffer=52428800', 'push', 'origin', 'main').catch(err => {
+  // The connection drops on big uploads, so many covers go in several small ones. The list goes last,
+  // so the live page never asks for a cover that is not there yet.
+  if (batches.length > 1) {
+    if (waiting.length) await git('reset', '--soft', 'origin/main'); // split what an earlier try left behind
+    for (const files of batches) {
+      await git('commit', '-m', 'Update watchlist', '--', ...files);
+      await push();
+    }
+  }
+  if (await git('status', '--porcelain', '--', ...CONTENT)) await git('commit', '-m', 'Update watchlist', '--', ...CONTENT);
+  await push();
+}
+
+// Plain HTTP/1.1 with a big buffer: uploads with covers were dropped without it.
+async function push() {
+  const send = () => git('-c', 'http.version=HTTP/1.1', '-c', 'http.postBuffer=157286400', 'push', 'origin', 'main');
+  await send().catch(send).catch(err => { // one more try, in case the connection dropped
     console.error(err.stderr);
-    throw new UserError('GitHub refused the push. The reason is in the editor window.');
+    throw new UserError('The upload did not get through. Your list is safe on this computer. Click Publish again.');
   });
 }
 
@@ -245,6 +299,10 @@ async function api(req, url) {
   if (route === 'GET /api/songs') {
     const q = (url.searchParams.get('q') || '').trim();
     return q ? searchSongs(q) : { songs: [] };
+  }
+  if (route === 'POST /api/links') {
+    const { ids } = await readBody(req);
+    return { links: await findLinks(ids.map(id => Number(/^anilist-(\d+)$/.exec(id)?.[1])).filter(Boolean)) };
   }
   if (route === 'POST /api/item') return fetchItem((await readBody(req)).id);
   if (route === 'PUT /api/items') {

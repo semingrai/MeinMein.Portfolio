@@ -14,7 +14,7 @@
       ],
       "color": "#288678",
       "cover": "covers/anilist-131942.png",
-      "score": null,
+      "score": 10,
       "review": ""
     },
     {
@@ -31,7 +31,7 @@
       ],
       "color": "#fff1bb",
       "cover": "covers/anilist-102883.png",
-      "score": null,
+      "score": 10,
       "review": ""
     },
     {
@@ -48,7 +48,7 @@
       ],
       "color": "#5dbbf1",
       "cover": "covers/anilist-190327.jpg",
-      "score": null,
+      "score": 10,
       "review": ""
     },
     {
@@ -69,23 +69,6 @@
       "review": ""
     },
     {
-      "id": "anilist-20474",
-      "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
-      "type": "Anime",
-      "year": 2014,
-      "studio": "david production",
-      "episodes": 48,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Supernatural"
-      ],
-      "color": "#b0559a",
-      "cover": "covers/anilist-20474.jpg",
-      "score": null,
-      "review": ""
-    },
-    {
       "id": "anilist-3603",
       "title": "JoJo no Kimyou na Bouken: Phantom Blood",
       "type": "Anime film",
@@ -99,7 +82,24 @@
       ],
       "color": "#e4ae35",
       "cover": "covers/anilist-3603.png",
-      "score": null,
+      "score": 10,
+      "review": ""
+    },
+    {
+      "id": "anilist-20474",
+      "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "david production",
+      "episodes": 48,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#b0559a",
+      "cover": "covers/anilist-20474.jpg",
+      "score": 10,
       "review": ""
     },
     {
@@ -116,7 +116,7 @@
       ],
       "color": "#e4d635",
       "cover": "covers/anilist-666.jpg",
-      "score": null,
+      "score": 10,
       "review": ""
     },
     {
@@ -133,7 +133,7 @@
       ],
       "color": "#e49343",
       "cover": "covers/anilist-14719.jpg",
-      "score": null,
+      "score": 10,
       "review": ""
     },
     {
@@ -150,7 +150,3613 @@
       ],
       "color": "#a1351a",
       "cover": "covers/anilist-665.jpg",
+      "score": 9.6,
+      "review": ""
+    },
+    {
+      "id": "anilist-18897",
+      "title": "Nisekoi",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "Shaft",
+      "episodes": 20,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#e4935d",
+      "cover": "covers/anilist-18897.jpg",
+      "score": 10,
+      "review": ""
+    },
+    {
+      "id": "anilist-100922",
+      "title": "Grand Blue Dreaming",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "Zero-G",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Sports"
+      ],
+      "color": "#5daee4",
+      "cover": "covers/anilist-100922.png",
+      "score": 9.9,
+      "review": ""
+    },
+    {
+      "id": "anilist-161645",
+      "title": "The Apothecary Diaries",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "OLM",
+      "episodes": 24,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "color": "#f1865d",
+      "cover": "covers/anilist-161645.jpg",
+      "score": 7.6,
+      "review": ""
+    },
+    {
+      "id": "anilist-99750",
+      "title": "I Want to Eat Your Pancreas",
+      "type": "Anime film",
+      "year": 2018,
+      "studio": "Studio VOLN",
+      "episodes": null,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#f1c9f1",
+      "cover": "covers/anilist-99750.jpg",
+      "score": 10,
+      "review": ""
+    },
+    {
+      "id": "anilist-140960",
+      "title": "SPY x FAMILY",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "CloverWorks",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "color": "#c9f1f1",
+      "cover": "covers/anilist-140960.jpg",
+      "score": 8.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-158928",
+      "title": "SPY x FAMILY CODE: White",
+      "type": "Anime film",
+      "year": 2023,
+      "studio": "WIT STUDIO",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#5078e4",
+      "cover": "covers/anilist-158928.jpg",
+      "score": 8.5,
+      "review": ""
+    },
+    {
+      "id": "anilist-97940",
+      "title": "Black Clover",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "Studio Pierrot",
+      "episodes": 170,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#d6c96b",
+      "cover": "covers/anilist-97940.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-120377",
+      "title": "Cyberpunk: Edgerunners",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "TRIGGER",
+      "episodes": 10,
+      "genres": [
+        "Action",
+        "Drama",
+        "Psychological"
+      ],
+      "color": "#78f150",
+      "cover": "covers/anilist-120377.jpg",
+      "score": 7.7,
+      "review": ""
+    },
+    {
+      "id": "anilist-20",
+      "title": "Naruto",
+      "type": "Anime",
+      "year": 2002,
+      "studio": "Studio Pierrot",
+      "episodes": 220,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e47850",
+      "cover": "covers/anilist-20.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-20605",
+      "title": "Tokyo Ghoul",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "Studio Pierrot",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "color": "#ff6b35",
+      "cover": "covers/anilist-20605.jpg",
+      "score": 8.7,
+      "review": ""
+    },
+    {
+      "id": "anilist-10075",
+      "title": "NARUTO×UT",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "",
+      "episodes": 1,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "color": "#0d6bf1",
+      "cover": "covers/anilist-10075.jpg",
       "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-155348",
+      "title": "ROAD OF NARUTO",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "Studio Pierrot",
+      "episodes": 1,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#f18650",
+      "cover": "covers/anilist-155348.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-1735",
+      "title": "Naruto: Shippuden",
+      "type": "Anime",
+      "year": 2007,
+      "studio": "Studio Pierrot",
+      "episodes": 500,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4865d",
+      "cover": "covers/anilist-1735.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-936",
+      "title": "Naruto the Movie: Legend of the Stone of Gelel",
+      "type": "Anime film",
+      "year": 2005,
+      "studio": "Studio Pierrot",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#f18643",
+      "cover": "covers/anilist-936.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-151807",
+      "title": "Solo Leveling",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#35bbf1",
+      "cover": "covers/anilist-151807.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-101280",
+      "title": "That Time I Got Reincarnated as a Slime",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "8-bit",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#5daef1",
+      "cover": "covers/anilist-101280.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-10659",
+      "title": "Naruto, the Genie, and the Three Wishes, Believe It!",
+      "type": "Anime",
+      "year": 2010,
+      "studio": "",
+      "episodes": 1,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "color": "#e48650",
+      "cover": "covers/anilist-10659.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-195604",
+      "title": "Black Clover Season 2",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "Studio Pierrot",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "color": "#f1a143",
+      "cover": "covers/anilist-195604.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-16498",
+      "title": "Attack on Titan",
+      "type": "Anime",
+      "year": 2013,
+      "studio": "WIT STUDIO",
+      "episodes": 25,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#f1a143",
+      "cover": "covers/anilist-16498.jpg",
+      "score": 8,
+      "review": ""
+    },
+    {
+      "id": "anilist-20876",
+      "title": "Nisekoi:",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Shaft",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#86e45d",
+      "cover": "covers/anilist-20876.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-119947",
+      "title": "Nisekoi: OVA",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "Shaft",
+      "episodes": 2,
+      "genres": [
+        "Comedy",
+        "Mahou Shoujo",
+        "Romance"
+      ],
+      "color": "#e48628",
+      "cover": "covers/anilist-119947.png",
+      "score": 9.9,
+      "review": ""
+    },
+    {
+      "id": "anilist-20464",
+      "title": "HAIKYU!!",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "Production I.G",
+      "episodes": 25,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "color": "#e48635",
+      "cover": "covers/anilist-20464.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-20728",
+      "title": "Nisekoi OVA",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "Shaft",
+      "episodes": 3,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "color": "#e4ae5d",
+      "cover": "covers/anilist-20728.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-269",
+      "title": "Bleach",
+      "type": "Anime",
+      "year": 2004,
+      "studio": "Studio Pierrot",
+      "episodes": 366,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#f1a150",
+      "cover": "covers/anilist-269.png",
+      "score": 6.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-169755",
+      "title": "BLEACH: Thousand-Year Blood War - The Conflict",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "PIERROT FILMS",
+      "episodes": 14,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#9f7848",
+      "cover": "covers/anilist-169755.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-116674",
+      "title": "BLEACH: Thousand-Year Blood War",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "Studio Pierrot",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#e45043",
+      "cover": "covers/anilist-116674.jpg",
+      "score": 4,
+      "review": ""
+    },
+    {
+      "id": "anilist-20958",
+      "title": "Attack on Titan Season 2",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "WIT STUDIO",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#e47850",
+      "cover": "covers/anilist-20958.jpg",
+      "score": 7.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-99147",
+      "title": "Attack on Titan Season 3",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "WIT STUDIO",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#4386e4",
+      "cover": "covers/anilist-99147.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-110277",
+      "title": "Attack on Titan Final Season",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "MAPPA",
+      "episodes": 16,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#ae6b35",
+      "cover": "covers/anilist-110277.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-176301",
+      "title": "The Apothecary Diaries Season 2",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "TOHO animation STUDIO",
+      "episodes": 24,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "color": "#e4bb50",
+      "cover": "covers/anilist-176301.jpg",
+      "score": 7.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-195516",
+      "title": "The Apothecary Diaries Season 3",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "OLM",
+      "episodes": 12,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "color": "#e4a128",
+      "cover": "covers/anilist-195516.jpg",
+      "score": 7.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-195539",
+      "title": "Cyberpunk: Edgerunners 2",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "TRIGGER",
+      "episodes": 10,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "color": "#fe286b",
+      "cover": "covers/anilist-195539.png",
+      "score": 7.1,
+      "review": ""
+    },
+    {
+      "id": "anilist-176496",
+      "title": "Solo Leveling Season 2 -Arise from the Shadow-",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "A-1 Pictures",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#e45093",
+      "cover": "covers/anilist-176496.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-116742",
+      "title": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "8-bit",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4a15d",
+      "cover": "covers/anilist-116742.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-156822",
+      "title": "That Time I Got Reincarnated as a Slime Season 3",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "8-bit",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4785d",
+      "cover": "covers/anilist-156822.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-182205",
+      "title": "That Time I Got Reincarnated as a Slime Season 4",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "8-bit",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#1abbd6",
+      "cover": "covers/anilist-182205.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-108511",
+      "title": "That Time I Got Reincarnated as a Slime Season 2",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "8-bit",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#f16b50",
+      "cover": "covers/anilist-108511.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-139498",
+      "title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
+      "type": "Anime film",
+      "year": 2022,
+      "studio": "8-bit",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#4393f1",
+      "cover": "covers/anilist-139498.jpg",
+      "score": 6.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-21698",
+      "title": "HAIKYU!! 3rd Season",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "Production I.G",
+      "episodes": 10,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "color": "#e48635",
+      "cover": "covers/anilist-21698.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-20992",
+      "title": "HAIKYU!! 2nd Season",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Production I.G",
+      "episodes": 25,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "color": "#f1860d",
+      "cover": "covers/anilist-20992.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-106625",
+      "title": "HAIKYU!! TO THE TOP",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "Production I.G",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sports"
+      ],
+      "color": "#f1a150",
+      "cover": "covers/anilist-106625.png",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-245",
+      "title": "GTO: Great Teacher Onizuka",
+      "type": "Anime",
+      "year": 1999,
+      "studio": "Studio Pierrot",
+      "episodes": 43,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "color": "#e4930d",
+      "cover": "covers/anilist-245.jpg",
+      "score": 7.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-21",
+      "title": "ONE PIECE",
+      "type": "Anime",
+      "year": 1999,
+      "studio": "Toei Animation",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e49335",
+      "cover": "covers/anilist-21.jpg",
+      "score": 1,
+      "review": ""
+    },
+    {
+      "id": "anilist-20850",
+      "title": "Tokyo Ghoul √A",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Studio Pierrot",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "color": "#e47828",
+      "cover": "covers/anilist-20850.jpg",
+      "score": 6.7,
+      "review": ""
+    },
+    {
+      "id": "anilist-21326",
+      "title": "Tokyo Ghoul: [PINTO]",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Studio Pierrot",
+      "episodes": 1,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "color": "#f1e4c9",
+      "cover": "covers/anilist-21326.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21132",
+      "title": "Tokyo Ghoul: [JACK]",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Studio Pierrot",
+      "episodes": 1,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Supernatural"
+      ],
+      "color": "#1a93d6",
+      "cover": "covers/anilist-21132.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-100240",
+      "title": "Tokyo Ghoul:re",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "Studio Pierrot",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Horror",
+        "Mystery"
+      ],
+      "color": "#282878",
+      "cover": "covers/anilist-100240.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-102351",
+      "title": "Tokyo Ghoul:re 2",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "Studio Pierrot",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Horror",
+        "Mystery"
+      ],
+      "color": "#f1e4c9",
+      "cover": "covers/anilist-102351.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-11757",
+      "title": "Sword Art Online",
+      "type": "Anime",
+      "year": 2012,
+      "studio": "A-1 Pictures",
+      "episodes": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#e4bb5d",
+      "cover": "covers/anilist-11757.jpg",
+      "score": 7.2,
+      "review": ""
+    },
+    {
+      "id": "anilist-21403",
+      "title": "Sword Art Online the Movie: Ordinal Scale",
+      "type": "Anime film",
+      "year": 2017,
+      "studio": "A-1 Pictures",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#ab6731",
+      "cover": "covers/anilist-21403.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20594",
+      "title": "Sword Art Online II",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "A-1 Pictures",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#e42843",
+      "cover": "covers/anilist-20594.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-100182",
+      "title": "Sword Art Online: Alicization",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "A-1 Pictures",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#50fefe",
+      "cover": "covers/anilist-100182.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-98659",
+      "title": "Classroom of the Elite",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "Lerche",
+      "episodes": 12,
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "color": "#bbf1a1",
+      "cover": "covers/anilist-98659.jpg",
+      "score": 6.5,
+      "review": ""
+    },
+    {
+      "id": "anilist-101965",
+      "title": "Sword Art Online Movie: Ordinal Scale - Sword Art Offline",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "",
+      "episodes": 1,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#2886e4",
+      "cover": "covers/anilist-101965.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-146066",
+      "title": "Classroom of the Elite Season 3",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "Lerche",
+      "episodes": 13,
+      "genres": [
+        "Drama",
+        "Psychological"
+      ],
+      "color": "#bbd6f1",
+      "cover": "covers/anilist-146066.jpg",
+      "score": 6.7,
+      "review": ""
+    },
+    {
+      "id": "anilist-145545",
+      "title": "Classroom of the Elite Season 2",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "Lerche",
+      "episodes": 13,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#bbe4f1",
+      "cover": "covers/anilist-145545.png",
+      "score": 6.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-20755",
+      "title": "Assassination Classroom",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Lerche",
+      "episodes": 22,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#f1e45d",
+      "cover": "covers/anilist-20755.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-177937",
+      "title": "SPY x FAMILY Season 3",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "WIT STUDIO",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "color": "#e4935d",
+      "cover": "covers/anilist-177937.jpg",
+      "score": 8.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-158927",
+      "title": "SPY x FAMILY Season 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "WIT STUDIO",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "color": "#c9f1f1",
+      "cover": "covers/anilist-158927.png",
+      "score": 8.2,
+      "review": ""
+    },
+    {
+      "id": "anilist-219714",
+      "title": "SPY x FAMILY Season 4",
+      "type": "Anime",
+      "year": 2027,
+      "studio": "WIT STUDIO",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "color": "#e4ae86",
+      "cover": "covers/anilist-219714.jpg",
+      "score": 8.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-21123",
+      "title": "DRIFTERS",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "Hoods Entertainment",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#6c1c25",
+      "cover": "covers/anilist-21123.png",
+      "score": 8,
+      "review": ""
+    },
+    {
+      "id": "anilist-16932",
+      "title": "Drifters (OVA)",
+      "type": "Anime",
+      "year": 2012,
+      "studio": "",
+      "episodes": 1,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "color": "#5093e4",
+      "cover": "covers/anilist-16932.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-97988",
+      "title": "DRIFTERS OVA",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "Hoods Entertainment",
+      "episodes": 3,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e46b35",
+      "cover": "covers/anilist-97988.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-21202",
+      "title": "KONOSUBA -God's blessing on this wonderful world!",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "Studio DEEN",
+      "episodes": 10,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Ecchi"
+      ],
+      "color": "#5daee4",
+      "cover": "covers/anilist-21202.png",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-21827",
+      "title": "Violet Evergarden",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "Kyoto Animation",
+      "episodes": 13,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "color": "#3586e4",
+      "cover": "covers/anilist-21827.png",
+      "score": 8,
+      "review": ""
+    },
+    {
+      "id": "anilist-21613",
+      "title": "Saga of Tanya the Evil",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "NUT",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "color": "#5b1c2e",
+      "cover": "covers/anilist-21613.png",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-20613",
+      "title": "Akame ga Kill!",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "WHITE FOX",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e45d43",
+      "cover": "covers/anilist-20613.jpg",
+      "score": 6.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-20631",
+      "title": "TRINITY SEVEN",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "Seven Arcs Pictures",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Ecchi"
+      ],
+      "color": "#e47850",
+      "cover": "covers/anilist-20631.png",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-130298",
+      "title": "The Eminence in Shadow",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "Nexus",
+      "episodes": 20,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#d61a1a",
+      "cover": "covers/anilist-130298.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-161964",
+      "title": "The Eminence in Shadow Season 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "Nexus",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#6b1a1a",
+      "cover": "covers/anilist-161964.jpg",
+      "score": 7.5,
+      "review": ""
+    },
+    {
+      "id": "anilist-182255",
+      "title": "Frieren: Beyond Journey’s End Season 2",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "MADHOUSE",
+      "episodes": 10,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#5dc9f1",
+      "cover": "covers/anilist-182255.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-154587",
+      "title": "Frieren: Beyond Journey’s End",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "MADHOUSE",
+      "episodes": 28,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#bbf1a1",
+      "cover": "covers/anilist-154587.jpg",
+      "score": 9,
+      "review": ""
+    },
+    {
+      "id": "anilist-209939",
+      "title": "Sousou no Frieren 3rd Season",
+      "type": "Anime",
+      "year": 2027,
+      "studio": "MADHOUSE",
+      "episodes": null,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#f1e4c9",
+      "cover": "covers/anilist-209939.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-130003",
+      "title": "BOCCHI THE ROCK!",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "CloverWorks",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Music",
+        "Slice of Life"
+      ],
+      "color": "#e4bb50",
+      "cover": "covers/anilist-130003.png",
+      "score": 7.1,
+      "review": ""
+    },
+    {
+      "id": "anilist-527",
+      "title": "Pokémon",
+      "type": "Anime",
+      "year": 1997,
+      "studio": "OLM",
+      "episodes": 276,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#ffae00",
+      "cover": "covers/anilist-527.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-158870",
+      "title": "Pokémon: To Be a Pokémon Master: Ultimate Journeys: The Series",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "OLM",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4a128",
+      "cover": "covers/anilist-158870.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-19291",
+      "title": "Pokémon the Series: XY",
+      "type": "Anime",
+      "year": 2013,
+      "studio": "OLM",
+      "episodes": 93,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#f1c928",
+      "cover": "covers/anilist-19291.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21304",
+      "title": "Pokémon: Hoopa—The Mischief Pokémon",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "OLM",
+      "episodes": 1,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "color": "#43bbf1",
+      "cover": "covers/anilist-21304.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-1527",
+      "title": "Pokémon: The Mastermind of Mirage Pokémon",
+      "type": "Anime",
+      "year": 2006,
+      "studio": "OLM",
+      "episodes": 1,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#f1e443",
+      "cover": "covers/anilist-1527.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-2201",
+      "title": "Pokémon Ranger and the Temple of the Sea",
+      "type": "Anime film",
+      "year": 2006,
+      "studio": "OLM",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#f1d650",
+      "cover": "covers/anilist-2201.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-171018",
+      "title": "DAN DA DAN",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "Science SARU",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#e47850",
+      "cover": "covers/anilist-171018.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-151970",
+      "title": "Shangri-La Frontier",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "C2C",
+      "episodes": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#5da1e4",
+      "cover": "covers/anilist-151970.jpg",
+      "score": 6.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-176508",
+      "title": "Shangri-La Frontier Season 2",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "C2C",
+      "episodes": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#285d86",
+      "cover": "covers/anilist-176508.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-189323",
+      "title": "Shangri-La Frontier Season 3",
+      "type": "Anime",
+      "year": 2027,
+      "studio": "C2C",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#f1ae35",
+      "cover": "covers/anilist-189323.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-5220",
+      "title": "Shangri-la",
+      "type": "Anime",
+      "year": 2009,
+      "studio": "GONZO",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "color": "#e46b5d",
+      "cover": "covers/anilist-5220.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-151801",
+      "title": "MASHLE: MAGIC AND MUSCLES",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#f1bb5d",
+      "cover": "covers/anilist-151801.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-166610",
+      "title": "MASHLE: MAGIC AND MUSCLES Season 2",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#e4c95d",
+      "cover": "covers/anilist-166610.jpg",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-20447",
+      "title": "Noragami",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "bones",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#bbe4f1",
+      "cover": "covers/anilist-20447.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-21128",
+      "title": "Noragami Aragoto",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "bones",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#781a0d",
+      "cover": "covers/anilist-21128.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20494",
+      "title": "Noragami OVA",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "bones",
+      "episodes": 2,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#caa262",
+      "cover": "covers/anilist-20494.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-182309",
+      "title": "Grand Blue Dreaming Season 2",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "Zero-G",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Sports"
+      ],
+      "color": "#0da1fe",
+      "cover": "covers/anilist-182309.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-199111",
+      "title": "Grand Blue Dreaming Season 3",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "Zero-G",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Sports"
+      ],
+      "color": "#5daed6",
+      "cover": "covers/anilist-199111.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-217136",
+      "title": "Grand Blue Season 4",
+      "type": "Anime",
+      "year": null,
+      "studio": "",
+      "episodes": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Sports"
+      ],
+      "color": "#f1e45d",
+      "cover": "covers/anilist-217136.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-19",
+      "title": "Monster",
+      "type": "Anime",
+      "year": 2004,
+      "studio": "MADHOUSE",
+      "episodes": 74,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "color": "#debd99",
+      "cover": "covers/anilist-19.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-153288",
+      "title": "Kaiju No. 8",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "Production I.G",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "color": "#f1e4ae",
+      "cover": "covers/anilist-153288.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-101347",
+      "title": "Dororo",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "MAPPA",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#d6bb6b",
+      "cover": "covers/anilist-101347.jpg",
+      "score": 8.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-33",
+      "title": "Berserk",
+      "type": "Anime",
+      "year": 1997,
+      "studio": "OLM",
+      "episodes": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e49350",
+      "cover": "covers/anilist-33.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-97643",
+      "title": "Berserk 2",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "Millepensee",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#f1c943",
+      "cover": "covers/anilist-97643.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21560",
+      "title": "Berserk (2016)",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "Millepensee",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e4a15d",
+      "cover": "covers/anilist-21560.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-127230",
+      "title": "Chainsaw Man",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "MAPPA",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "color": "#6b1a1a",
+      "cover": "covers/anilist-127230.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-171627",
+      "title": "Chainsaw Man – The Movie: Reze Arc",
+      "type": "Anime film",
+      "year": 2025,
+      "studio": "MAPPA",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "color": "#e43550",
+      "cover": "covers/anilist-171627.png",
+      "score": 9.9,
+      "review": ""
+    },
+    {
+      "id": "anilist-101348",
+      "title": "Vinland Saga",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "WIT STUDIO",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#f16b5d",
+      "cover": "covers/anilist-101348.jpg",
+      "score": 8,
+      "review": ""
+    },
+    {
+      "id": "anilist-136430",
+      "title": "Vinland Saga Season 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "MAPPA",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e4a135",
+      "cover": "covers/anilist-136430.jpg",
+      "score": 5.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-101759",
+      "title": "The Promised Neverland",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "CloverWorks",
+      "episodes": 12,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "color": "#e4ae50",
+      "cover": "covers/anilist-101759.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-6875",
+      "title": "Iron Man",
+      "type": "Anime",
+      "year": 2010,
+      "studio": "MADHOUSE",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha"
+      ],
+      "color": "#28a1fe",
+      "cover": "covers/anilist-6875.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-120120",
+      "title": "Tokyo Revengers",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "LIDENFILMS",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#f1865d",
+      "cover": "covers/anilist-120120.jpg",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-142853",
+      "title": "Tokyo Revengers Season 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "LIDENFILMS",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#d6431a",
+      "cover": "covers/anilist-142853.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-163329",
+      "title": "Tokyo Revengers Season 2 Part 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "LIDENFILMS",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#d65d1a",
+      "cover": "covers/anilist-163329.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-105310",
+      "title": "Fire Force",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "david production",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "color": "#f1bb28",
+      "cover": "covers/anilist-105310.jpg",
+      "score": 6.5,
+      "review": ""
+    },
+    {
+      "id": "anilist-114236",
+      "title": "Fire Force Season 2",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "david production",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "color": "#f1c935",
+      "cover": "covers/anilist-114236.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-149118",
+      "title": "Fire Force Season 3",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "david production",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "color": "#ffa135",
+      "cover": "covers/anilist-149118.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-179062",
+      "title": "Fire Force Season 3 Part 2",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "david production",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "color": "#febb28",
+      "cover": "covers/anilist-179062.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-120",
+      "title": "Fruits Basket",
+      "type": "Anime",
+      "year": 2001,
+      "studio": "Studio DEEN",
+      "episodes": 26,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#e4861a",
+      "cover": "covers/anilist-120.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-3588",
+      "title": "Soul Eater",
+      "type": "Anime",
+      "year": 2008,
+      "studio": "bones",
+      "episodes": 51,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4bb5d",
+      "cover": "covers/anilist-3588.png",
+      "score": 6.6,
+      "review": ""
+    },
+    {
+      "id": "anilist-270",
+      "title": "Hellsing",
+      "type": "Anime",
+      "year": 2001,
+      "studio": "GONZO",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Horror",
+        "Supernatural"
+      ],
+      "color": "#e4ae43",
+      "cover": "covers/anilist-270.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-777",
+      "title": "Hellsing Ultimate",
+      "type": "Anime",
+      "year": 2006,
+      "studio": "MADHOUSE",
+      "episodes": 10,
+      "genres": [
+        "Action",
+        "Horror",
+        "Supernatural"
+      ],
+      "color": "#e4431a",
+      "cover": "covers/anilist-777.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-11077",
+      "title": "HELLSING: THE DAWN",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "Graphinica",
+      "episodes": 3,
+      "genres": [
+        "Action",
+        "Horror",
+        "Supernatural"
+      ],
+      "color": "#e4ae5d",
+      "cover": "covers/anilist-11077.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-98460",
+      "title": "Devilman Crybaby",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "Science SARU",
+      "episodes": 10,
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror"
+      ],
+      "color": "#f1e4c9",
+      "cover": "covers/anilist-98460.png",
+      "score": 8,
+      "review": ""
+    },
+    {
+      "id": "anilist-105333",
+      "title": "Dr. STONE",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "TMS Entertainment",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#c9d678",
+      "cover": "covers/anilist-105333.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-113936",
+      "title": "Dr. STONE: STONE WARS",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "TMS Entertainment",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4bb50",
+      "cover": "covers/anilist-113936.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-131518",
+      "title": "Dr. STONE New World",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "TMS Entertainment",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#1aa1f1",
+      "cover": "covers/anilist-131518.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-189117",
+      "title": "Dr. STONE SCIENCE FUTURE Cour 2",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "TMS Entertainment",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4ae28",
+      "cover": "covers/anilist-189117.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-162670",
+      "title": "Dr. STONE New World Part 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "TMS Entertainment",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e45d6b",
+      "cover": "covers/anilist-162670.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-30",
+      "title": "Neon Genesis Evangelion",
+      "type": "Anime",
+      "year": 1995,
+      "studio": "GAINAX",
+      "episodes": 26,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha"
+      ],
+      "color": "#f17843",
+      "cover": "covers/anilist-30.jpg",
+      "score": 7.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-918",
+      "title": "Gintama",
+      "type": "Anime",
+      "year": 2006,
+      "studio": "Sunrise",
+      "episodes": 201,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#f1865d",
+      "cover": "covers/anilist-918.jpg",
+      "score": 7.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-9969",
+      "title": "Gintama Season 2",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "Sunrise",
+      "episodes": 51,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#6baed6",
+      "cover": "covers/anilist-9969.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20996",
+      "title": "Gintama Season 3",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Bandai Namco Pictures",
+      "episodes": 51,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#e45d86",
+      "cover": "covers/anilist-20996.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-97889",
+      "title": "Gintama Season 4",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "Bandai Namco Pictures",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#e4d650",
+      "cover": "covers/anilist-97889.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-7472",
+      "title": "Gintama - The Movie",
+      "type": "Anime film",
+      "year": 2010,
+      "studio": "Sunrise",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "color": "#e4ae50",
+      "cover": "covers/anilist-7472.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21087",
+      "title": "One-Punch Man",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "MADHOUSE",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "color": "#e4ae5d",
+      "cover": "covers/anilist-21087.jpg",
+      "score": 7.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-153800",
+      "title": "One-Punch Man Season 3",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "J.C.STAFF",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "color": "#e4ae50",
+      "cover": "covers/anilist-153800.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-97668",
+      "title": "One-Punch Man Season 2",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "J.C.STAFF",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "color": "#e4bb50",
+      "cover": "covers/anilist-97668.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20729",
+      "title": "World Trigger",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "Toei Animation",
+      "episodes": 73,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "color": "#feae0d",
+      "cover": "covers/anilist-20729.png",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-127400",
+      "title": "World Trigger 3rd Season",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "Toei Animation",
+      "episodes": 14,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "color": "#1a6b6b",
+      "cover": "covers/anilist-127400.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-114087",
+      "title": "World Trigger 2nd Season",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "Toei Animation",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "color": "#e44343",
+      "cover": "covers/anilist-114087.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21355",
+      "title": "Re:ZERO -Starting Life in Another World-",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "WHITE FOX",
+      "episodes": 25,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#f150ae",
+      "cover": "covers/anilist-21355.jpg",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-120700",
+      "title": "Re:Zero kara Hajimeru Kyuukei Jikan (Break Time) 2nd Season",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "Studio PuYUKAI",
+      "episodes": 13,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#a1f1c9",
+      "cover": "covers/anilist-120700.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-105190",
+      "title": "Darwin's Game",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "Nexus",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "color": "#e45d78",
+      "cover": "covers/anilist-105190.jpg",
+      "score": 5.4,
+      "review": ""
+    },
+    {
+      "id": "anilist-99698",
+      "title": "King's Game",
+      "type": "Anime",
+      "year": 2017,
+      "studio": "Seven",
+      "episodes": 12,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "color": "#d6351a",
+      "cover": "covers/anilist-99698.jpg",
+      "score": 5.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-1535",
+      "title": "Death Note",
+      "type": "Anime",
+      "year": 2006,
+      "studio": "MADHOUSE",
+      "episodes": 37,
+      "genres": [
+        "Mystery",
+        "Psychological",
+        "Supernatural"
+      ],
+      "color": "#4a78ad",
+      "cover": "covers/anilist-1535.jpg",
+      "score": 7.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-20931",
+      "title": "Death Parade",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "MADHOUSE",
+      "episodes": 12,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#35a1f1",
+      "cover": "covers/anilist-20931.jpg",
+      "score": 6.2,
+      "review": ""
+    },
+    {
+      "id": "anilist-20665",
+      "title": "Your lie in April",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "A-1 Pictures",
+      "episodes": 22,
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "color": "#e4bb50",
+      "cover": "covers/anilist-20665.png",
+      "score": 7.6,
+      "review": ""
+    },
+    {
+      "id": "anilist-101291",
+      "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "CloverWorks",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "color": "#0d43f1",
+      "cover": "covers/anilist-101291.jpg",
+      "score": 6.9,
+      "review": ""
+    },
+    {
+      "id": "anilist-6045",
+      "title": "Kimi ni Todoke: From Me to You",
+      "type": "Anime",
+      "year": 2009,
+      "studio": "Production I.G",
+      "episodes": 25,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#e45d6b",
+      "cover": "covers/anilist-6045.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-9656",
+      "title": "Kimi ni Todoke: From Me to You Season 2",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "Production I.G",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#f18635",
+      "cover": "covers/anilist-9656.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-168872",
+      "title": "Kimi ni Todoke: From Me to You Season 3",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "Production I.G",
+      "episodes": 5,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#e4ae50",
+      "cover": "covers/anilist-168872.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-141391",
+      "title": "Call of the Night",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "LIDENFILMS",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance"
+      ],
+      "color": "#5d5de4",
+      "cover": "covers/anilist-141391.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-181444",
+      "title": "The Fragrant Flower Blooms With Dignity",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "CloverWorks",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#6baed6",
+      "cover": "covers/anilist-181444.jpg",
+      "score": 7.1,
+      "review": ""
+    },
+    {
+      "id": "anilist-4936",
+      "title": "Ninja Hattori-kun",
+      "type": "Anime",
+      "year": 1981,
+      "studio": "",
+      "episodes": 694,
+      "genres": [
+        "Comedy"
+      ],
+      "color": "#fed650",
+      "cover": "covers/anilist-4936.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-18845",
+      "title": "Ninja Hattori-kun (2012)",
+      "type": "Anime",
+      "year": 2012,
+      "studio": "",
+      "episodes": 52,
+      "genres": [
+        "Comedy"
+      ],
+      "color": "#e42828",
+      "cover": "covers/anilist-18845.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-177143",
+      "title": "Ninja Hattori-kun: Nin Nin Ninpou Enikki no Maki",
+      "type": "Anime film",
+      "year": 1982,
+      "studio": "",
+      "episodes": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "color": "#d6931a",
+      "cover": "covers/anilist-177143.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-2471",
+      "title": "Doraemon",
+      "type": "Anime",
+      "year": 1979,
+      "studio": "Shin-Ei Animation",
+      "episodes": 1787,
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "color": "#43aef1",
+      "cover": "covers/anilist-2471.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-501",
+      "title": "Doraemon",
+      "type": "Anime",
+      "year": 1973,
+      "studio": "",
+      "episodes": 26,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#f1a143",
+      "cover": "covers/anilist-501.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-3727",
+      "title": "Doraemon: Nobita's Dinosaur",
+      "type": "Anime film",
+      "year": 1980,
+      "studio": "Shin-Ei Animation",
+      "episodes": null,
+      "genres": [
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e4a150",
+      "cover": "covers/anilist-3727.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "tvmaze-55578",
+      "title": "Doraemon",
+      "type": "Show",
+      "year": 2005,
+      "studio": "TV Asahi",
+      "episodes": 940,
+      "genres": [
+        "Comedy",
+        "Children"
+      ],
+      "color": "#00aff0",
+      "cover": "covers/tvmaze-55578.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-177709",
+      "title": "SAKAMOTO DAYS",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "TMS Entertainment",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "color": "#c9f1f1",
+      "cover": "covers/anilist-177709.png",
+      "score": 7.3,
+      "review": ""
+    },
+    {
+      "id": "anilist-204363",
+      "title": "SAKAMOTO DAYS Season 2",
+      "type": "Anime",
+      "year": 2027,
+      "studio": "TMS Entertainment",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "color": "#e4bb50",
+      "cover": "covers/anilist-204363.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-184237",
+      "title": "SAKAMOTO DAYS Part 2",
+      "type": "Anime",
+      "year": 2025,
+      "studio": "TMS Entertainment",
+      "episodes": 11,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "color": "#e4c943",
+      "cover": "covers/anilist-184237.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-126169",
+      "title": "Code Geass: Hangyaku no Lelouch DVD Magazine",
+      "type": "Anime",
+      "year": 2007,
+      "studio": "",
+      "episodes": 10,
+      "genres": [
+        "Comedy"
+      ],
+      "color": "#b79747",
+      "cover": "covers/anilist-126169.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "tvmaze-951",
+      "title": "Ben 10",
+      "type": "Show",
+      "year": 2005,
+      "studio": "Cartoon Network",
+      "episodes": 49,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science-Fiction"
+      ],
+      "color": "#e2fd00",
+      "cover": "covers/tvmaze-951.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "tvmaze-22084",
+      "title": "Ben 10",
+      "type": "Show",
+      "year": 2016,
+      "studio": "Cartoon Network",
+      "episodes": 169,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science-Fiction"
+      ],
+      "color": "#10f7db",
+      "cover": "covers/tvmaze-22084.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "tvmaze-1264",
+      "title": "Ben 10: Omniverse",
+      "type": "Show",
+      "year": 2012,
+      "studio": "Cartoon Network",
+      "episodes": 80,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science-Fiction"
+      ],
+      "color": "#79be30",
+      "cover": "covers/tvmaze-1264.jpg",
+      "score": 8,
+      "review": ""
+    },
+    {
+      "id": "tvmaze-1301",
+      "title": "Ben 10: Alien Force",
+      "type": "Show",
+      "year": 2008,
+      "studio": "Cartoon Network",
+      "episodes": 46,
+      "genres": [
+        "Action",
+        "Children"
+      ],
+      "color": "#d2e228",
+      "cover": "covers/tvmaze-1301.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "tvmaze-1263",
+      "title": "Ben 10: Ultimate Alien",
+      "type": "Show",
+      "year": 2010,
+      "studio": "Cartoon Network",
+      "episodes": 52,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science-Fiction"
+      ],
+      "color": "#8dee00",
+      "cover": "covers/tvmaze-1263.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-150672",
+      "title": "OSHI NO KO",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "Doga Kobo",
+      "episodes": 11,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#ff35c9",
+      "cover": "covers/anilist-150672.png",
+      "score": 6.5,
+      "review": ""
+    },
+    {
+      "id": "anilist-166531",
+      "title": "OSHI NO KO Season 2",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "Doga Kobo",
+      "episodes": 13,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#e44343",
+      "cover": "covers/anilist-166531.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-182587",
+      "title": "OSHI NO KO Season 3",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "Doga Kobo",
+      "episodes": 11,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#d643e4",
+      "cover": "covers/anilist-182587.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-209827",
+      "title": "[Oshi no Ko] Final Season",
+      "type": "Anime",
+      "year": null,
+      "studio": "Doga Kobo",
+      "episodes": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#e4a150",
+      "cover": "covers/anilist-209827.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20872",
+      "title": "Plastic Memories",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "Doga Kobo",
+      "episodes": 13,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "color": "#f1865d",
+      "cover": "covers/anilist-20872.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-6547",
+      "title": "Angel Beats!",
+      "type": "Anime",
+      "year": 2010,
+      "studio": "P.A.WORKS",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#5d78f1",
+      "cover": "covers/anilist-6547.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-1689",
+      "title": "5 Centimeters per Second",
+      "type": "Anime film",
+      "year": 2007,
+      "studio": "CoMix Wave",
+      "episodes": null,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#d6a178",
+      "cover": "covers/anilist-1689.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21519",
+      "title": "Your Name.",
+      "type": "Anime film",
+      "year": 2016,
+      "studio": "CoMix Wave",
+      "episodes": null,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "color": "#0da1e4",
+      "cover": "covers/anilist-21519.png",
+      "score": 6.6,
+      "review": ""
+    },
+    {
+      "id": "anilist-106286",
+      "title": "Weathering With You",
+      "type": "Anime film",
+      "year": 2019,
+      "studio": "CoMix Wave",
+      "episodes": null,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#5dbbe4",
+      "cover": "covers/anilist-106286.png",
+      "score": 6.7,
+      "review": ""
+    },
+    {
+      "id": "anilist-121",
+      "title": "Fullmetal Alchemist",
+      "type": "Anime",
+      "year": 2003,
+      "studio": "bones",
+      "episodes": 51,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e4bb43",
+      "cover": "covers/anilist-121.png",
+      "score": 8.7,
+      "review": ""
+    },
+    {
+      "id": "anilist-664",
+      "title": "Fullmetal Alchemist: Reflections",
+      "type": "Anime",
+      "year": 2005,
+      "studio": "bones",
+      "episodes": 1,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "color": "#285093",
+      "cover": "covers/anilist-664.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-5114",
+      "title": "Fullmetal Alchemist: Brotherhood",
+      "type": "Anime",
+      "year": 2009,
+      "studio": "bones",
+      "episodes": 64,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e4c993",
+      "cover": "covers/anilist-5114.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-136",
+      "title": "Hunter x Hunter",
+      "type": "Anime",
+      "year": 1999,
+      "studio": "Nippon Animation",
+      "episodes": 62,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "color": "#e4ae5d",
+      "cover": "covers/anilist-136.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-5081",
+      "title": "Bakemonogatari",
+      "type": "Anime",
+      "year": 2009,
+      "studio": "Shaft",
+      "episodes": 15,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "color": "#4393e4",
+      "cover": "covers/anilist-5081.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-101921",
+      "title": "Kaguya-sama: Love is War",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance"
+      ],
+      "color": "#e45086",
+      "cover": "covers/anilist-101921.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-112641",
+      "title": "Kaguya-sama: Love is War?",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Psychological",
+        "Romance"
+      ],
+      "color": "#50bbe4",
+      "cover": "covers/anilist-112641.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-9253",
+      "title": "Steins;Gate",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "WHITE FOX",
+      "episodes": 24,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "color": "#ffd6ae",
+      "cover": "covers/anilist-9253.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21234",
+      "title": "ERASED",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "A-1 Pictures",
+      "episodes": 12,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Psychological"
+      ],
+      "color": "#f1a150",
+      "cover": "covers/anilist-21234.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-124080",
+      "title": "Horimiya",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "CloverWorks",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#5dc9f1",
+      "cover": "covers/anilist-124080.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-113415",
+      "title": "JUJUTSU KAISEN",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "MAPPA",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "color": "#e45d5d",
+      "cover": "covers/anilist-113415.jpg",
+      "score": 6.8,
+      "review": ""
+    },
+    {
+      "id": "anilist-145064",
+      "title": "JUJUTSU KAISEN Season 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "MAPPA",
+      "episodes": 23,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "color": "#a178d6",
+      "cover": "covers/anilist-145064.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-131573",
+      "title": "JUJUTSU KAISEN 0",
+      "type": "Anime film",
+      "year": 2021,
+      "studio": "MAPPA",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Supernatural"
+      ],
+      "color": "#f1c95d",
+      "cover": "covers/anilist-131573.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-172463",
+      "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "MAPPA",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "color": "#78aee4",
+      "cover": "covers/anilist-172463.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-204066",
+      "title": "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+      "type": "Anime film",
+      "year": 2025,
+      "studio": "MAPPA",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "color": "#e49335",
+      "cover": "covers/anilist-204066.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-10793",
+      "title": "Guilty Crown",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "Production I.G",
+      "episodes": 22,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha"
+      ],
+      "color": "#2893a1",
+      "cover": "covers/anilist-10793.jpg",
+      "score": 7.2,
+      "review": ""
+    },
+    {
+      "id": "anilist-112151",
+      "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "type": "Anime film",
+      "year": 2020,
+      "studio": "ufotable",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#5dc9f1",
+      "cover": "covers/anilist-112151.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-101922",
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "type": "Anime",
+      "year": 2019,
+      "studio": "ufotable",
+      "episodes": 26,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#f1c9ae",
+      "cover": "covers/anilist-101922.jpg",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-129874",
+      "title": "Demon Slayer: Kimetsu no Yaiba Mugen Train Arc",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "ufotable",
+      "episodes": 7,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#f1a15d",
+      "cover": "covers/anilist-129874.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-178788",
+      "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "type": "Anime film",
+      "year": 2025,
+      "studio": "ufotable",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#35bbe4",
+      "cover": "covers/anilist-178788.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-166240",
+      "title": "Demon Slayer: Kimetsu no Yaiba Hashira Training Arc",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "ufotable",
+      "episodes": 8,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e4d6ae",
+      "cover": "covers/anilist-166240.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21196",
+      "title": "Kabaneri of the Iron Fortress",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "WIT STUDIO",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#e48650",
+      "cover": "covers/anilist-21196.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-98663",
+      "title": "Kabaneri of the Iron Fortress: Life That Burns",
+      "type": "Anime film",
+      "year": 2017,
+      "studio": "WIT STUDIO",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#e49350",
+      "cover": "covers/anilist-98663.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-98662",
+      "title": "Kabaneri of the Iron Fortress: Light That Gathers",
+      "type": "Anime film",
+      "year": 2016,
+      "studio": "WIT STUDIO",
+      "episodes": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "color": "#e48643",
+      "cover": "covers/anilist-98662.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-108465",
+      "title": "Mushoku Tensei: Jobless Reincarnation",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "Studio Bind",
+      "episodes": 11,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi"
+      ],
+      "color": "#43a1e4",
+      "cover": "covers/anilist-108465.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-146065",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "Studio Bind",
+      "episodes": 13,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi"
+      ],
+      "color": "#35aee4",
+      "cover": "covers/anilist-146065.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-178789",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 3",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "Studio Bind",
+      "episodes": 14,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi"
+      ],
+      "color": "#28bbe4",
+      "cover": "covers/anilist-178789.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-166873",
+      "title": "Mushoku Tensei: Jobless Reincarnation Season 2 Part 2",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "Studio Bind",
+      "episodes": 12,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Ecchi"
+      ],
+      "color": "#6b431a",
+      "cover": "covers/anilist-166873.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-15809",
+      "title": "The Devil is a Part-Timer!",
+      "type": "Anime",
+      "year": 2013,
+      "studio": "WHITE FOX",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "color": "#e4356b",
+      "cover": "covers/anilist-15809.jpg",
+      "score": 6.5,
+      "review": ""
+    },
+    {
+      "id": "anilist-130592",
+      "title": "The Devil is a Part-Timer! Season 2",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "Studio 3Hz",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "color": "#f15d93",
+      "cover": "covers/anilist-130592.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-155168",
+      "title": "The Devil is a Part-Timer! Season 2 Part 2",
+      "type": "Anime",
+      "year": 2023,
+      "studio": "Studio 3Hz",
+      "episodes": 12,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "color": "#28aee4",
+      "cover": "covers/anilist-155168.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-21660",
+      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?: Is It Wrong to Expect a Hot Spring in a Dungeon?",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "J.C.STAFF",
+      "episodes": 1,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Ecchi"
+      ],
+      "color": "#c9d6f1",
+      "cover": "covers/anilist-21660.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20920",
+      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
+      "type": "Anime",
+      "year": 2015,
+      "studio": "J.C.STAFF",
+      "episodes": 13,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#aee4d6",
+      "cover": "covers/anilist-20920.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-112125",
+      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon? II: Is It Wrong to Go Searching for Herbs on a Deserted Island?",
+      "type": "Anime",
+      "year": 2020,
+      "studio": "J.C.STAFF",
+      "episodes": 1,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Ecchi"
+      ],
+      "color": "#50c9fe",
+      "cover": "covers/anilist-112125.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-9989",
+      "title": "Anohana: The Flower We Saw That Day",
+      "type": "Anime",
+      "year": 2011,
+      "studio": "A-1 Pictures",
+      "episodes": 11,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "color": "#0d78e4",
+      "cover": "covers/anilist-9989.jpg",
+      "score": 6,
+      "review": ""
+    },
+    {
+      "id": "anilist-14813",
+      "title": "My Teen Romantic Comedy SNAFU",
+      "type": "Anime",
+      "year": 2013,
+      "studio": "Brain's Base",
+      "episodes": 13,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "color": "#e4780d",
+      "cover": "covers/anilist-14813.jpg",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-6702",
+      "title": "Fairy Tail",
+      "type": "Anime",
+      "year": 2009,
+      "studio": "Satelight",
+      "episodes": 175,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "color": "#e45d50",
+      "cover": "covers/anilist-6702.png",
+      "score": 4,
+      "review": ""
+    },
+    {
+      "id": "anilist-99423",
+      "title": "DARLING in the FRANXX",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "TRIGGER",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Mecha"
+      ],
+      "color": "#f15043",
+      "cover": "covers/anilist-99423.png",
+      "score": 5,
+      "review": ""
+    },
+    {
+      "id": "anilist-137822",
+      "title": "BLUE LOCK",
+      "type": "Anime",
+      "year": 2022,
+      "studio": "8-bit",
+      "episodes": 24,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sports"
+      ],
+      "color": "#286be4",
+      "cover": "covers/anilist-137822.png",
+      "score": 7,
+      "review": ""
+    },
+    {
+      "id": "anilist-163146",
+      "title": "BLUE LOCK Season 2",
+      "type": "Anime",
+      "year": 2024,
+      "studio": "8-bit",
+      "episodes": 14,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sports"
+      ],
+      "color": "#6ba128",
+      "cover": "covers/anilist-163146.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-199588",
+      "title": "Gals Can't Be Kind to Otaku!?",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "TMS Entertainment",
+      "episodes": 12,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "color": "#e4c9a1",
+      "cover": "covers/anilist-199588.jpg",
+      "score": 5,
       "review": ""
     }
   ]

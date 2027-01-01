@@ -1,5 +1,5 @@
 // Series: the full ranking keeps the parts of one series together, and JoJo parts bring their own opening.
-// Both go by title, so new parts work as soon as they are added.
+// Parts are found by title, and by the links between titles that the editor gets from AniList.
 
 const isJojo = item => /jojo's bizarre adventure|jojo no kimyou na bouken/i.test(item.title);
 
@@ -7,9 +7,9 @@ const isJojo = item => /jojo's bizarre adventure|jojo no kimyou na bouken/i.test
 const ENDING = /\s+(\((tv|\d{4})\)|(the )?final season.*|\d+(st|nd|rd|th) season.*|season \d+.*|(part|cour) \d+|(?<!\bno\. )\d)$/i;
 const ROMAN = /\s+(II|III|IV|VI{0,3})$/;
 
-export function seriesOf(item) {
+function seriesOf(item) {
   if (isJojo(item)) return "JoJo's Bizarre Adventure";
-  let name = item.title.split(/:\s|\s[-–~[]/)[0].trim();
+  let name = item.title.split(/:\s|:$|\s[-–~[]/)[0].trim();
   for (let last; last !== name;) {
     last = name;
     name = name.replace(ENDING, '').replace(ROMAN, '');
@@ -17,10 +17,38 @@ export function seriesOf(item) {
   return name || item.title;
 }
 
+// Splits a list into series, in the order their best parts are ranked. Shows and anime only meet through links.
+export function groupSeries(items) {
+  const leader = new Map();
+  const find = key => {
+    while (leader.has(key) && leader.get(key) !== key) key = leader.get(key);
+    return key;
+  };
+  const join = (a, b) => leader.set(find(a), find(b));
+  const ids = new Set(items.map(i => i.id));
+  for (const item of items) {
+    join(item.id, `${item.type === 'Show' ? 'show' : 'anime'} ${seriesOf(item).toLowerCase()}`);
+    for (const id of item.links ? item.links.split(',') : []) {
+      if (ids.has(`anilist-${id}`)) join(item.id, `anilist-${id}`);
+    }
+  }
+  return [...Map.groupBy(items, item => find(item.id)).values()];
+}
+
+// The name most parts share. On a tie, the shortest.
+export function seriesName(parts) {
+  const names = Map.groupBy(parts.map(seriesOf), name => name.toLowerCase());
+  return [...names.values()].sort((a, b) => b.length - a.length || a[0].length - b[0].length)[0][0];
+}
+
 // The part of the title that differs: "Golden Wind", "Season 2".
-export function partName(item) {
-  const rest = item.title.replace(/^jojo no kimyou na bouken/i, '').replace(seriesOf(item), '').replace(/^[:\s]+|[:\s]+$/g, '').replace(/^-(.+?)-/, '$1');
-  return rest.length < 4 || rest.startsWith('(') ? item.title : rest;
+export function partName(item, series) {
+  const title = item.title.replace(/^jojo no kimyou na bouken/i, series);
+  let rest = '';
+  if (title.toLowerCase().startsWith(series.toLowerCase()) && /^(:\s|\s)/.test(title.slice(series.length))) rest = title.slice(series.length);
+  else if (title.endsWith(`: ${series}`)) rest = title.slice(0, -series.length);
+  rest = rest.replace(/^[:\s]+([-–]\s)?|[:\s]+$/g, '').replace(/^-(.+?)-/, '$1');
+  return rest.length < 4 || rest.startsWith('(') ? item.title : rest[0].toUpperCase() + rest.slice(1);
 }
 
 // Official 30 second previews from Apple Music. The first match wins.
