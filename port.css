@@ -239,6 +239,22 @@ section, nav {
   color: #0a0a0a;
 }
 
+.about-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 15px;
+}
+
+.watchlist-button {
+  background: #3e91a6;
+  color: #0a0a0a;
+}
+
+.watchlist-button:hover {
+  background: #6fc3d8;
+  border-color: #6fc3d8;
+}
+
 .skills-content ul {
   list-style: none;
   padding: 0;

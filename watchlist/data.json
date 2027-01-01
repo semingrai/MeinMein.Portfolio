@@ -1,0 +1,89 @@
+{
+  "items": [
+    {
+      "id": "anilist-21450",
+      "title": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "david production",
+      "episodes": 39,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#c9a150",
+      "cover": "covers/anilist-21450.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-102883",
+      "title": "JoJo's Bizarre Adventure: Golden Wind",
+      "type": "Anime",
+      "year": 2018,
+      "studio": "david production",
+      "episodes": 39,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#fff1bb",
+      "cover": "covers/anilist-102883.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-20474",
+      "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "david production",
+      "episodes": 48,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#b0559a",
+      "cover": "covers/anilist-20474.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-131942",
+      "title": "JoJo's Bizarre Adventure: Stone Ocean",
+      "type": "Anime",
+      "year": 2021,
+      "studio": "david production",
+      "episodes": 38,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#288678",
+      "cover": "covers/anilist-131942.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-190327",
+      "title": "JoJo's Bizarre Adventure: Steel Ball Run",
+      "type": "Anime",
+      "year": 2026,
+      "studio": "david production",
+      "episodes": 12,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#5dbbf1",
+      "cover": "covers/anilist-190327.jpg",
+      "score": null,
+      "review": ""
+    }
+  ]
+}
