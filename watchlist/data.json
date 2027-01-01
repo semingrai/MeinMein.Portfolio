@@ -1,20 +1,20 @@
 {
   "items": [
     {
-      "id": "anilist-21450",
-      "title": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+      "id": "anilist-131942",
+      "title": "JoJo's Bizarre Adventure: Stone Ocean",
       "type": "Anime",
-      "year": 2016,
+      "year": 2021,
       "studio": "david production",
-      "episodes": 39,
+      "episodes": 38,
       "genres": [
         "Action",
         "Adventure",
         "Drama"
       ],
-      "color": "#c9a150",
-      "cover": "covers/anilist-21450.jpg",
-      "score": 10,
+      "color": "#288678",
+      "cover": "covers/anilist-131942.png",
+      "score": null,
       "review": ""
     },
     {
@@ -31,40 +31,6 @@
       ],
       "color": "#fff1bb",
       "cover": "covers/anilist-102883.png",
-      "score": null,
-      "review": ""
-    },
-    {
-      "id": "anilist-20474",
-      "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
-      "type": "Anime",
-      "year": 2014,
-      "studio": "david production",
-      "episodes": 48,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Supernatural"
-      ],
-      "color": "#b0559a",
-      "cover": "covers/anilist-20474.jpg",
-      "score": null,
-      "review": ""
-    },
-    {
-      "id": "anilist-131942",
-      "title": "JoJo's Bizarre Adventure: Stone Ocean",
-      "type": "Anime",
-      "year": 2021,
-      "studio": "david production",
-      "episodes": 38,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "color": "#288678",
-      "cover": "covers/anilist-131942.png",
       "score": null,
       "review": ""
     },
@@ -86,6 +52,40 @@
       "review": ""
     },
     {
+      "id": "anilist-21450",
+      "title": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+      "type": "Anime",
+      "year": 2016,
+      "studio": "david production",
+      "episodes": 39,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#c9a150",
+      "cover": "covers/anilist-21450.jpg",
+      "score": 10,
+      "review": ""
+    },
+    {
+      "id": "anilist-20474",
+      "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
+      "type": "Anime",
+      "year": 2014,
+      "studio": "david production",
+      "episodes": 48,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#b0559a",
+      "cover": "covers/anilist-20474.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
       "id": "anilist-3603",
       "title": "JoJo no Kimyou na Bouken: Phantom Blood",
       "type": "Anime film",
@@ -99,6 +99,57 @@
       ],
       "color": "#e4ae35",
       "cover": "covers/anilist-3603.png",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-666",
+      "title": "JoJo's Bizarre Adventure",
+      "type": "Anime",
+      "year": 1993,
+      "studio": "APPP",
+      "episodes": 6,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#e4d635",
+      "cover": "covers/anilist-666.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-14719",
+      "title": "JoJo's Bizarre Adventure (TV)",
+      "type": "Anime",
+      "year": 2012,
+      "studio": "david production",
+      "episodes": 26,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "color": "#e49343",
+      "cover": "covers/anilist-14719.jpg",
+      "score": null,
+      "review": ""
+    },
+    {
+      "id": "anilist-665",
+      "title": "JoJo's Bizarre Adventure (2000)",
+      "type": "Anime",
+      "year": 2000,
+      "studio": "APPP",
+      "episodes": 7,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "color": "#a1351a",
+      "cover": "covers/anilist-665.jpg",
       "score": null,
       "review": ""
     }
