@@ -197,7 +197,8 @@ async function publish() {
     await git('add', '-A', '--', ...CONTENT);
     await git('commit', '-m', 'Update watchlist', '--', ...CONTENT);
   }
-  await git('push', 'origin', 'main').catch(err => {
+  // Plain HTTP/1.1 with a big buffer: uploads with covers were dropped without it.
+  await git('-c', 'http.version=HTTP/1.1', '-c', 'http.postBuffer=52428800', 'push', 'origin', 'main').catch(err => {
     console.error(err.stderr);
     throw new UserError('GitHub refused the push. The reason is in the editor window.');
   });
